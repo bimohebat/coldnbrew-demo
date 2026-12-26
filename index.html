@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cold N Brew — Kopi, Makanan, dan Teman Santai</title>
+<meta name="description" content="Profil Cold N Brew: sajian kopi cold brew, makanan, dan dessert untuk menemani waktu santai Anda.">
+<meta name="theme-color" content="#f2ebe0">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Ilustrasi produk (dipakai berulang) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cup" viewBox="0 0 120 180">
+    <rect x="66" y="0" width="8" height="70" rx="4" fill="#55301b" transform="rotate(7 70 35)"/>
+    <path d="M12 36h96l-12 134q-1 8-9 8H33q-8 0-9-8z" fill="#dbe6e8"/>
+    <path d="M17 52h86l-10 112q-1 8-8 8H35q-7 0-8-8z" fill="#8a5029"/>
+    <path d="M25 140h70l-3 24q-1 8-8 8H36q-7 0-8-8z" fill="#55301b"/>
+    <g fill="#fff" opacity=".55"><rect x="30" y="54" width="22" height="22" rx="5" transform="rotate(-12 41 65)"/><rect x="60" y="62" width="22" height="22" rx="5" transform="rotate(14 71 73)"/><rect x="42" y="78" width="20" height="20" rx="5" transform="rotate(5 52 88)"/></g>
+    <rect x="22" y="96" width="76" height="46" rx="6" fill="#f2ebe0"/>
+    <image href="assets/logo.svg" x="30" y="104" width="60" height="30"/>
+    <rect x="8" y="28" width="104" height="12" rx="6" fill="#201410"/>
+  </symbol>
+  <symbol id="bottle" viewBox="0 0 90 200">
+    <rect x="31" y="2" width="28" height="18" rx="4" fill="#110d0b"/>
+    <path d="M33 18h24v28q0 8 14 20 9 8 9 22v96q0 14-14 14H24q-14 0-14-14V88q0-14 9-22 14-12 14-20z" fill="#4a2717"/>
+    <rect x="10" y="104" width="70" height="56" fill="#f2ebe0"/>
+    <image href="assets/logo.svg" x="17" y="115" width="56" height="34"/>
+    <path d="M20 90q0-10 9-18v24z" fill="#fff" opacity=".18"/>
+  </symbol>
+  <symbol id="croissant" viewBox="0 0 180 120">
+    <g stroke="#a45f27" stroke-width="4" fill="#d9933f">
+      <ellipse cx="28" cy="80" rx="23" ry="17" transform="rotate(-34 28 80)"/><ellipse cx="152" cy="80" rx="23" ry="17" transform="rotate(34 152 80)"/>
+      <ellipse cx="55" cy="66" rx="27" ry="31" transform="rotate(-20 55 66)"/><ellipse cx="125" cy="66" rx="27" ry="31" transform="rotate(20 125 66)"/>
+      <ellipse cx="90" cy="60" rx="31" ry="39" fill="#e6a64f"/>
+    </g>
+  </symbol>
+  <symbol id="sandwich" viewBox="0 0 170 150">
+    <path d="M85 8 160 108H10z" fill="#e9bd7c" stroke="#a45f27" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="8" y="104" width="154" height="10" rx="5" fill="#6f9a3c"/><rect x="11" y="113" width="148" height="10" fill="#c4432f"/><rect x="9" y="122" width="152" height="9" fill="#f0c34a"/><rect x="10" y="130" width="150" height="14" rx="6" fill="#dca764"/>
+  </symbol>
+  <symbol id="donut" viewBox="0 0 140 140">
+    <circle cx="70" cy="70" r="66" fill="#c98342"/>
+    <path d="M70 12c34 0 58 24 58 56 0 12-10 8-14 20s-6 34-30 34c-14 0-18-8-32-10S12 100 12 70s24-58 58-58z" fill="#55301b"/>
+    <circle cx="70" cy="70" r="22" fill="#e9c795" stroke="#a45f27" stroke-width="4"/>
+    <g stroke="#f2ebe0" stroke-width="5" stroke-linecap="round"><path d="m40 36 8 5M84 28l-3 9M108 58l-9 3M100 100l-7-6M58 110l8-4M28 74l2-10M46 92l7 6M62 32l1 9"/></g>
+  </symbol>
+  <symbol id="cookie" viewBox="0 0 120 120">
+    <circle cx="60" cy="60" r="55" fill="#cf9150" stroke="#9c5b2b" stroke-width="5"/>
+    <g fill="#4a2717"><circle cx="40" cy="36" r="9"/><circle cx="78" cy="44" r="7"/><circle cx="56" cy="66" r="10"/><circle cx="32" cy="78" r="7"/><circle cx="84" cy="82" r="8"/></g>
+  </symbol>
+  <symbol id="cake" viewBox="0 0 160 140">
+    <path d="M14 56 108 30l40 26z" fill="#f7efe2"/>
+    <path d="M14 56h134v70H14z" fill="#6b3a1f"/><path d="M14 78h134v10H14zM14 104h134v10H14z" fill="#f2e3cb"/>
+    <path d="M14 56h134v11q-8 12-17 0-9 16-20 0-10 9-19 0-9 18-20 0-10 10-20 0-10 15-20 0-9 8-18 0z" fill="#3b2014"/>
+    <circle cx="106" cy="30" r="14" fill="#c4432f"/><path d="M106 18q4-14 16-16" stroke="#6f9a3c" stroke-width="4" fill="none"/>
+  </symbol>
+  <symbol id="bean" viewBox="0 0 60 80">
+    <ellipse cx="30" cy="40" rx="26" ry="36" fill="#552c19"/><path d="M28 7q-10 20 3 33t1 33" stroke="#240f08" stroke-width="5" fill="none"/>
+  </symbol>
+  <symbol id="ice" viewBox="0 0 70 70">
+    <rect x="4" y="4" width="62" height="62" rx="15" fill="#dbe8ec" stroke="#fff" stroke-width="4"/><path d="M17 40v13h17" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<!-- 1. Animasi pembuka -->
+<div class="intro" id="intro">
+  <video id="introVideo" src="assets/intro.mp4" poster="assets/poster.jpg" muted playsinline autoplay preload="auto" aria-label="Animasi pembuka Cold N Brew"></video>
+  <button class="skip" id="skip" type="button">Lewati animasi</button>
+  <div class="intro-bar"><i id="introBar"></i></div>
+</div>
+
+<!-- Tirai transisi -->
+<div class="curtain" id="curtain" aria-hidden="true"><span class="logo"></span></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#beranda" class="brand" aria-label="Cold N Brew, ke beranda"><span class="logo"></span></a>
+  <nav id="menu" aria-label="Navigasi utama">
+    <a href="#tentang">Tentang Kami</a>
+    <a href="#cold-brew">Cold Brew</a>
+    <a href="#produk">Produk</a>
+    <a href="#visi">Visi &amp; Misi</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main>
+  <section class="hero" id="beranda">
+    <div class="hero-copy">
+      <h1><span class="line"><span>Segar.</span></span><span class="line"><span>Dingin.</span></span><span class="line"><span>Bersahaja.</span></span></h1>
+      <p>Cold N Brew menghadirkan kopi seduh dingin, makanan, dan dessert sebagai teman santai Anda di setiap kesempatan.</p>
+      <div class="actions">
+        <a class="btn magnetic" href="#produk">Lihat Produk Kami</a>
+        <a class="btn btn-line magnetic" href="#tentang">Kenali Kami</a>
+      </div>
+    </div>
+    <div class="hero-art" id="heroArt" aria-hidden="true">
+      <div class="disc"></div>
+      <svg class="h-cup" data-depth="14"><use href="#cup"/></svg>
+      <svg class="h-ice a" data-depth="34"><use href="#ice"/></svg>
+      <svg class="h-ice b" data-depth="-26"><use href="#ice"/></svg>
+      <svg class="h-bean a" data-depth="-40"><use href="#bean"/></svg>
+      <svg class="h-bean b" data-depth="28"><use href="#bean"/></svg>
+    </div>
+  </section>
+
+  <div class="sheet">
+    <div class="marquee" aria-hidden="true"><div id="marquee"><span>Kopi • Makanan • Dessert • Teman Santai •&nbsp;</span><span>Kopi • Makanan • Dessert • Teman Santai •&nbsp;</span></div></div>
+
+    <section class="about wrap" id="tentang">
+      <h2>Tentang Cold N Brew</h2>
+      <p class="statement" id="statement">Cold N Brew adalah usaha kuliner yang memadukan kopi seduh dingin dengan makanan dan dessert pilihan. Kami percaya bahwa secangkir kopi yang baik dapat menghadirkan jeda yang menenangkan di tengah kesibukan.</p>
+      <div class="two">
+        <p>Nama kami mencerminkan sajian utama kami, yaitu <em>cold brew</em>: kopi yang diseduh secara perlahan menggunakan air dingin. Kesabaran dalam proses tersebut menjadi cerminan cara kami melayani setiap pelanggan.</p>
+        <p>Selain minuman, kami menyediakan <em>pastry</em>, <em>sandwich</em>, aneka dessert, serta kemasan box yang praktis untuk dibawa pulang, dinikmati bersama keluarga, atau disajikan dalam pertemuan Anda.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="brew" id="cold-brew">
+    <div class="wrap">
+      <div class="brew-head">
+        <h2>Apa itu cold brew?</h2>
+        <p><em>Cold brew</em> adalah metode menyeduh kopi dengan merendam bubuk kopi bergiling kasar di dalam air dingin atau air bersuhu ruang selama kurang lebih 12 hingga 24 jam. Berbeda dengan es kopi biasa yang diseduh panas lalu didinginkan, cara ini umumnya menghasilkan rasa yang lebih lembut, halus, dan tidak terlalu asam.</p>
+      </div>
+      <ol class="steps">
+        <li><b>1</b><h3>Menggiling</h3><p>Biji kopi pilihan digiling kasar agar sarinya keluar secara perlahan dan seimbang.</p></li>
+        <li><b>2</b><h3>Merendam</h3><p>Bubuk kopi direndam dalam air dingin selama 12 hingga 24 jam.</p></li>
+        <li><b>3</b><h3>Menyaring</h3><p>Rendaman disaring dengan cermat sehingga diperoleh sari kopi yang jernih.</p></li>
+        <li><b>4</b><h3>Menyajikan</h3><p>Kopi disajikan dingin bersama es batu, susu, atau dalam kemasan botol.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 2. Transisi box -->
+  <section class="unbox" id="box" aria-label="Isi box Cold N Brew">
+    <div class="stage" id="stage">
+      <div class="unbox-head">
+        <h2>Satu box, penuh rasa.</h2>
+        <p id="unboxHint">Gulir ke bawah untuk membuka box.</p>
+      </div>
+      <div class="box" id="boxEl">
+        <svg class="box-back" viewBox="0 0 300 300" aria-hidden="true">
+          <ellipse cx="150" cy="282" rx="140" ry="14" fill="#201410" opacity=".18"/>
+          <path d="M40 110 80 80h180l-40 30z" fill="#6d4b2b"/>
+          <polygon class="flap-back" points="80,80 260,80 240,95 60,95" fill="#d8b384"/>
+        </svg>
+        <svg class="box-front" viewBox="0 0 300 300" aria-hidden="true">
+          <path d="M40 110h180v170H40z" fill="#c59a69"/>
+          <path d="M220 110 260 80v170l-40 30z" fill="#9f784d"/>
+          <polygon class="flap-left" points="40,110 80,80 130,80 90,110" fill="#cfa876"/>
+          <polygon class="flap-right" points="220,110 260,80 210,80 170,110" fill="#b8905f"/>
+          <polygon class="flap-front" points="40,110 220,110 240,95 60,95" fill="#dcb98b"/>
+          <path class="tape" d="M118 110l40-30h24l-40 30v34h-24z" fill="#201410"/>
+          <image href="assets/logo.svg" x="62" y="175" width="136" height="70"/>
+        </svg>
+      </div>
+      <ul class="items" id="items">
+        <li data-x="0" data-y="-1" data-r="-6"><svg viewBox="0 0 120 180"><use href="#cup"/></svg><span>Cold Brew</span></li>
+        <li data-x="-.58" data-y="-.82" data-r="-12"><svg viewBox="0 0 180 120"><use href="#croissant"/></svg><span>Croissant</span></li>
+        <li data-x=".58" data-y="-.82" data-r="14"><svg viewBox="0 0 140 140"><use href="#donut"/></svg><span>Donat</span></li>
+        <li data-x="-1" data-y="-.15" data-r="8"><svg viewBox="0 0 170 150"><use href="#sandwich"/></svg><span>Sandwich</span></li>
+        <li data-x="1" data-y="-.15" data-r="-8"><svg viewBox="0 0 160 140"><use href="#cake"/></svg><span>Kue Cokelat</span></li>
+        <li data-x="-.74" data-y=".62" data-r="-16"><svg viewBox="0 0 90 200"><use href="#bottle"/></svg><span>Kopi Botolan</span></li>
+        <li data-x=".74" data-y=".62" data-r="18"><svg viewBox="0 0 120 120"><use href="#cookie"/></svg><span>Cookies</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="products" id="produk">
+    <div class="wrap">
+      <h2>Produk kami</h2>
+      <ul class="rows">
+        <li data-preview="cup"><h3>Kopi</h3><p><em>Cold brew</em> murni, kopi susu dingin, dan <em>cold brew</em> dalam kemasan botol.</p><svg viewBox="0 0 120 180" aria-hidden="true"><use href="#cup"/></svg></li>
+        <li data-preview="sandwich"><h3>Makanan</h3><p><em>Sandwich</em> dan <em>croissant</em> yang mengenyangkan untuk menemani kopi Anda.</p><svg viewBox="0 0 170 150" aria-hidden="true"><use href="#sandwich"/></svg></li>
+        <li data-preview="cake"><h3>Dessert</h3><p>Donat, <em>cookies</em>, dan kue cokelat sebagai penutup yang manis.</p><svg viewBox="0 0 160 140" aria-hidden="true"><use href="#cake"/></svg></li>
+        <li data-preview="bottle"><h3>Box</h3><p>Paduan minuman dan kudapan dalam satu kemasan, siap dibawa pulang.</p><svg viewBox="0 0 90 200" aria-hidden="true"><use href="#bottle"/></svg></li>
+      </ul>
+    </div>
+    <div class="preview" id="preview" aria-hidden="true"><svg viewBox="0 0 200 200"><use href="#cup" x="30" y="20" width="140" height="160"/></svg></div>
+  </section>
+
+  <section class="vision" id="visi">
+    <div class="wrap">
+      <article class="card">
+        <h2>Visi</h2>
+        <p class="big">Menjadi tempat pilihan bagi masyarakat untuk menikmati kopi seduh dingin dan hidangan berkualitas dalam suasana yang nyaman.</p>
+      </article>
+      <article class="card alt">
+        <h2>Misi</h2>
+        <ul>
+          <li>Menyajikan kopi dengan proses seduh yang cermat dan mutu yang konsisten.</li>
+          <li>Menghadirkan makanan dan dessert segar sebagai pendamping yang serasi.</li>
+          <li>Memberikan pelayanan yang ramah, santun, dan tanggap.</li>
+          <li>Menyediakan kemasan yang praktis tanpa mengurangi kualitas sajian.</li>
+        </ul>
+      </article>
+      <article class="card dark">
+        <h2>Nilai kami</h2>
+        <dl>
+          <div><dt>Kualitas</dt><dd>Kami memperhatikan setiap bahan dan setiap tahap penyajian.</dd></div>
+          <div><dt>Kesabaran</dt><dd>Cita rasa yang baik memerlukan waktu, dan kami menghargainya.</dd></div>
+          <div><dt>Kehangatan</dt><dd>Sajian kami dingin, namun sambutan kami senantiasa hangat.</dd></div>
+        </dl>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="kontak">
+  <div class="wrap">
+    <h2>Santai dulu, seruput kemudian.</h2>
+    <p>Kami dengan senang hati menerima pertanyaan, pesanan box, maupun tawaran kerja sama dari Anda.</p>
+    <!-- GANTI DI SINI dengan data asli Anda -->
+    <dl class="info">
+      <div><dt>Alamat</dt><dd>Akan segera diinformasikan</dd></div>
+      <div><dt>Jam operasional</dt><dd>Akan segera diinformasikan</dd></div>
+      <div><dt>WhatsApp</dt><dd>Akan segera diinformasikan</dd></div>
+      <div><dt>Instagram</dt><dd>Akan segera diinformasikan</dd></div>
+    </dl>
+    <span class="logo giant"></span>
+    <div class="foot"><small>© 2026 Cold N Brew. Seluruh hak cipta dilindungi.</small><a href="#beranda">Kembali ke atas</a></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
